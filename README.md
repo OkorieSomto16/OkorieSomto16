@@ -1,12 +1,14 @@
-<img align="right" width="300" alt="Coding cat" src="https://raw.githubusercontent.com/OkorieSomto16/OkorieSomto16/main/Peace%20Dont%20Talk%20To%20Me%20GIF.gif">
+# Hey there, I'm Somto Okorie
 
-<h1>Hey there, I'm Somto Okorie</h1>
+<img align="right" width="220" src="./Peace%20Dont%20Talk%20To%20Me%20GIF.gif" alt="Funny GIF" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=8B9DFF&width=400&lines=Aspiring+AI+Engineer;Python+Learner;Always+a+Student" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=8B9DFF&width=400&height=40&lines=Aspiring+AI+Engineer;Python+Learner;Always+a+Student" alt="Typing animation" />
 
 **`Exploring intelligence, technology, and everything in between`**
 
 *Training myself before training models.*
+
+<br clear="all" />
 
 ## 🧠 About Me
 
